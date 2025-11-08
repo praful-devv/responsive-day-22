@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  font-size: 1vw;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 40vw 20vw 20vw 20vw;
+  grid-template-rows: 60% 40%;
+  grid-template-areas: "aside section section section" "aside box1 box2 box3";
+}
+main aside {
+  grid-area: aside;
+  display: flex;
+}
+main aside img {
+  flex-grow: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main section {
+  grid-area: section;
+  display: flex;
+}
+main section img {
+  flex-grow: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #box1 {
+  grid-area: box1;
+  display: flex;
+}
+main #box1 img {
+  flex-grow: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #box2 {
+  grid-area: box2;
+  display: flex;
+}
+main #box2 img {
+  flex-grow: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main #box3 {
+  grid-area: box3;
+  display: flex;
+}
+main #box3 img {
+  flex-grow: 1;
+  -o-object-fit: cover;
+     object-fit: cover;
+}/*# sourceMappingURL=style.css.map */
